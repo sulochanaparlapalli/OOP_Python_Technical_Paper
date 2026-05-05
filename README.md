@@ -2,9 +2,13 @@
 
 ### A Python OOP Conceptual & Implementation Guide
 
+--- 
+
 ## 1. Abstract
 
 Object-Oriented Programming (OOP) is a programming paradigm that structures software around objects, which combine data and behavior. Python provides strong support for OOP, enabling developers to build scalable, modular, and reusable systems. This document explains OOP concepts with structured theory and practical Python implementations.
+
+---
 
 ## 2. Introduction
 
@@ -19,6 +23,8 @@ It is based on four pillars:
 * Abstraction
 * Inheritance
 * Polymorphism
+
+---
 
 ## 3. Classes and Objects
 
@@ -46,6 +52,8 @@ car2 = Car("BMW", 180)
 car1.display()
 car2.display()
 ```
+
+---
 
 ## 4. Encapsulation
 
@@ -80,6 +88,8 @@ account.withdraw(200)
 
 print("Balance:", account.get_balance())
 ```
+
+---
 
 ## 5. Inheritance
 
@@ -194,6 +204,8 @@ d.showB()
 d.showC()
 ```
 
+---
+
 ## 6. Polymorphism
 
 Polymorphism is an Object-Oriented Programming (OOP) concept in which a single method, function, or operator can behave differently.
@@ -222,6 +234,8 @@ def make_sound(animal):
 make_sound(bird)
 make_sound(cat)
 ```
+
+---
 
 ## 7. Abstraction
 
@@ -258,6 +272,8 @@ rect = Rectangle(10, 5)
 print("Area:", rect.area())
 ```
 
+---
+
 ## 8. Advantages of OOP
 
 * Code reusability
@@ -266,6 +282,32 @@ print("Area:", rect.area())
 * Real-world modeling
 * Scalable architecture
 
+---
+
 ## 9. Conclusion
 
 Object-Oriented Programming in Python provides a structured way to design software using real-world modeling. By applying encapsulation, inheritance, polymorphism, and abstraction, developers can build maintainable and scalable systems. Python’s simplicity makes it one of the best languages for implementing OOP concepts effectively.
+
+---
+
+## 10. References
+
+### 1. Python Documentation
+
+- Python Classes Tutorial  
+  https://docs.python.org/3/tutorial/classes.html  
+
+### 2. W3Schools
+
+- Python Classes and Objects  
+  https://www.w3schools.com/python/python_classes.asp  
+
+### 3. GeeksforGeeks
+
+- Python OOP Concepts  
+  https://www.geeksforgeeks.org/python/python-oops-concepts/  
+
+- Python Classes and Objects  
+  https://www.geeksforgeeks.org/python/python-classes-and-objects/  
+
+
